@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "productId": { "type": "string" },
+    "status": { "type": "string", "enum": ["found", "not-found"] },
+    "url": { "type": "string" },
+    "sourceName": { "type": "string" },
+    "pageTitle": { "type": "string" },
+    "confidence": { "type": "string", "enum": ["high", "medium", "low"] },
+    "rationale": { "type": "string" }
+  },
+  "required": ["productId", "status", "url", "sourceName", "pageTitle", "confidence", "rationale"],
+  "additionalProperties": false
+}

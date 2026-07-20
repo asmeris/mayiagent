@@ -1,0 +1,48 @@
+# Local environments and credentials
+.env*
+.envrc
+.codex/
+.direnv/
+
+# Local Nix development files
+shell.nix
+flake.nix
+flake.lock
+result
+result-*
+
+# Local research and video assets
+/research/
+/samples/
+
+# Dependencies and generated application output
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+.cache/
+.turbo/
+*.tsbuildinfo
+
+# Python bytecode and native build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.dylib
+*.dll
+*.o
+*.a
+
+# Runtime data and test output
+/data/*.sqlite
+/data/*.sqlite-*
+playwright-report/
+test-results/
+*.log
+
+# OS and editor files
+.DS_Store
+.~lock.*#
